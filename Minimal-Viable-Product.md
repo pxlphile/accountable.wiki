@@ -1,0 +1,1 @@
+Here go requirements that create the Minimal Viable Product (MVP). An MVP consists of features that build the very basic working program skeleton.
